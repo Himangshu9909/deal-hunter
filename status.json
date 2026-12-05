@@ -1,0 +1,38 @@
+{
+ "run_at": 1796474387,
+ "sources": {
+  "desidime": {
+   "ok": false,
+   "error": "RuntimeError: desidime /deals?order_by=new -> HTTP 403",
+   "secs": 0.1
+  },
+  "telegram": {
+   "ok": true,
+   "deals": 57,
+   "secs": 2.8
+  },
+  "reddit": {
+   "ok": false,
+   "error": "RuntimeError: reddit HTTP 404",
+   "secs": 0.1
+  },
+  "amazon": {
+   "ok": true,
+   "deals": 0,
+   "secs": 0.6
+  },
+  "flipkart": {
+   "ok": true,
+   "deals": 197,
+   "secs": 6.9
+  }
+ },
+ "scraped": 240,
+ "feed_candidates": 147,
+ "push_candidates": 31,
+ "pushed": 8,
+ "overflow": 10,
+ "fcm_configured": true,
+ "dry_run": false,
+ "watch_sent": 0
+}
